@@ -1,3 +1,8 @@
+# 1.0.14
+
+- Service definitions moved from XML to PHP, because Shopware 6.8 no longer loads XML configuration. Nothing changes in behaviour.
+- Tested with Shopware 6.7.17.0.
+
 # 1.0.13
 
 - Changed: from Shopware 6.7.9.0 on, the newsletter subscription at checkout uses Shopware's current method instead of the deprecated one. This avoids deprecation notices and keeps the subscription working when the Shopware 6.8 feature flag is enabled.

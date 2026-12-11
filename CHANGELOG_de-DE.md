@@ -1,3 +1,8 @@
+# 1.0.14
+
+- Die Service-Definitionen sind von XML auf PHP umgestellt, weil Shopware 6.8 keine XML-Konfiguration mehr lädt. Am Verhalten ändert sich nichts.
+- Getestet mit Shopware 6.7.17.0.
+
 # 1.0.13
 
 - Geändert: Ab Shopware 6.7.9.0 nutzt die Newsletter-Anmeldung im Checkout die aktuelle Shopware-Methode statt der veralteten. Das vermeidet Deprecation-Hinweise, und die Anmeldung funktioniert auch bei aktiviertem Shopware-6.8-Feature-Flag.
